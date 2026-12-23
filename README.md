@@ -259,7 +259,7 @@ chapter across 15 observation periods.
 
 ### References
 
-(Primary reference not available in provided documentation.)
+Newcomb T. (1961). The acquaintance process. New York: Holt, Reinhard & Winston.
 
 ## GENERAL SOCIAL SURVEY 2004 (SURVEY)
 
