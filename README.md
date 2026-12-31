@@ -175,9 +175,9 @@ Weeks, M. R., Convey, M., Dickson-Gomez, J., Li, J., Radda, K., Martinez, M., & 
 ## EIES ELECTRONIC COMMUNICATION NETWORK
 
 - **Dataset Name:** EIES Electronic Communication Network
-- **File:** eies.rda
-- **R Objects:** ebin1 (igraph) — Interactions at time 1
-ebin2 (igraph) — Interactions at time 2 net_1 (network) — Interactions at time 1 (duplicate of ebin1) net_2 (network) — Interactions at time 2 (duplicate of ebin2) ebin_dynamic (networkDynamic) — Interactions at both times
+- **File:** eiesDynamic.rda
+- **R Objects:** eiesI1 (igraph) — Interactions at time 1
+eiesI2 (igraph) — Interactions at time 2 eiesN1 (network) — Interactions at time 1 (duplicate of eiesI1) eiesN2 (network) — Interactions at time 2 (duplicate of eiesI2) eiesDynamic (networkDynamic) — Interactions at both times
 
 ### Background
 
@@ -191,11 +191,11 @@ These data arose from an early experiment on computer mediated communication. Fi
 - **Network Type:** One mode, longitudinal (repeated cross-sections)
 - **Directed:** Yes
 - **Weighted:** Yes
-- **ebin1:** 32 nodes | 152 edges | weighted
-- **ebin2:** 32 nodes | 204 edges | weighted
-- **net_1:** 32 nodes | 152 edges | weighted
-- **net_2:** 32 nodes | 204 edges | weighted
-- **ebin_dynamic:** 32 nodes | 356 edges | weighted
+- **eiesI1:** 32 nodes | 152 edges | weighted
+- **eiesI2:** 32 nodes | 204 edges | weighted
+- **eiesN1:** 32 nodes | 152 edges | weighted
+- **eiesN2:** 32 nodes | 204 edges | weighted
+- **eiesDynamic:** 32 nodes | 356 edges | weighted
 
 ### Attributes
 
