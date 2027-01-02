@@ -23,6 +23,7 @@ A reference guide to the datasets included in the **intronets** package.
 - [SAMPSON MONASTERY NETWORK](#sampson-monastery-network)
 - [STATE OF THE UNION WORD NETWORK (TEXT)](#state-of-the-union-word-network-text)
 - [TRADE NETWORKS](#trade-networks)
+- [WIRING ROOM](#wiring-room)
 
 ## BALI TERRORIST NETWORK
 
