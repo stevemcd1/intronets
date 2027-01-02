@@ -960,12 +960,12 @@ The employees worked in a single room and include two inspectors (I1 and I3), th
 - **Network Type:** Multiplex (six one-mode networks, shared node set)
 - **Directed:** Yes for 2 networks (wiring_hlp and wiring_job)
 - **Weighted:** wiring_job only (other networks are binary)
-- **wiring_pos (Positive):** 14 nodes | 13 edges | weighted
+- **wiring_pos (Positive):** 14 nodes | 13 edges | binary
 - **wiring_neg  (Negative):** 14 nodes | 19 edges | binary
 - **wiring_gam  (Games):** 14 nodes | 28 edges | binary
 - **wiring_con  (Conflict):** 14 nodes | 19 edges | binary
 - **wiring_hlp  (Helping):** 14 nodes | 24 edges | binary
-- **wiring_job  (Job Trading):** 14 nodes | 49 edges | weighted
+- **wiring_job  (Job Trading):** 14 nodes | 7 edges | weighted
 
 ### Attributes
 
