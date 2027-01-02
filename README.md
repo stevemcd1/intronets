@@ -22,7 +22,7 @@ A reference guide to the datasets included in the **intronets** package.
 - [PADGETT FLORENTINE FAMILIES MARRIAGE NETWORK](#padgett-florentine-families-marriage-network)
 - [SAMPSON MONASTERY NETWORK](#sampson-monastery-network)
 - [STATE OF THE UNION WORD NETWORK (TEXT)](#state-of-the-union-word-network-text)
-- [COUNTRIES TRADE NETWORKS](#countries-trade-networks)
+- [TRADE NETWORKS](#trade-networks)
 
 ## BALI TERRORIST NETWORK
 
@@ -882,9 +882,9 @@ sotuwordnet represents the one mode projection of sotunet showing the connection
 
 Arnold, Taylor B. (2022). sotu: United States Presidential State of the Union Addresses. https://cran.r-project.org/package=sotu
 
-## COUNTRIES TRADE NETWORKS
+## TRADE NETWORKS
 
-- **Dataset Name:** Countries Trade Networks
+- **Dataset Name:** Trade Networks
 - **File:** tradenets.rda
 - **R Objects:** mg (igraph) — Manufactured Goods trade network
 f (igraph) — Foods trade network c (igraph) — Crude Materials trade network m (igraph) — Minerals & Fuels trade network d (igraph) — Diplomatic Exchange network trade_attr (data frame) — Country-level attributes
@@ -936,3 +936,51 @@ Multiplex Network Analysis
 Smith, D., & White, D. (1988). Structure and dynamics of the global economy: Network analysis of international trade 1965–1980. Unpublished manuscript.
 
 Wasserman, S., & Faust, K. (1994). Social Network Analysis: Methods and Applications. Cambridge University Press.
+
+## Wiring Room
+
+- **Dataset Name:** Wiring Room
+- **File:** wiring.rda
+- **R Objects:** wiring_pos (igraph) — Friendship network
+wiring_neg (igraph) — Antagonistic (negative) behavior wiring_gam (igraph) — Participation in horseplay wiring_con (igraph) — Participation in arguments about open windows wiring_hlp (igraph) — Helping others with work wiring_job (igraph) — Number of times workers traded job assignments 
+
+### Background
+
+These are the observational data on 14 Western Electric (Hawthorne Plant) employees from the bank wiring room first presented in Roethlisberger & Dickson (1939). The data are better known through a scrutiny made of the interactions in Homans (1950), and the CONCOR analysis presented in Breiger et al (1975).
+
+The employees worked in a single room and include two inspectors (I1 and I3), three solderers (S1, S2 and S3), and nine wiremen or assemblers (W1 to W9). The interaction categories include: RDGAM, participation in horseplay;  RDCON, participation in arguments about open windows;  RDPOS, friendship;  RDNEG, antagonistic (negative) behavior; RDHLP, helping others with work; and RDJOB, the number of times workers traded job assignments.
+
+- **Data Collection:** Roethlisberger F. and Dickson W. (1939)
+
+- **Domain:** Workplace Relations 
+
+### Network Structure
+
+- **Network Type:** Multiplex (six one-mode networks, shared node set)
+- **Directed:** Yes for 2 networks (wiring_hlp and wiring_job)
+- **Weighted:** wiring_job only (other networks are binary)
+- **wiring_pos (Positive):** 14 nodes | 13 edges | weighted
+- **wiring_neg  (Negative):** 14 nodes | 19 edges | binary
+- **wiring_gam  (Games):** 14 nodes | 28 edges | binary
+- **wiring_con  (Conflict):** 14 nodes | 19 edges | binary
+- **wiring_hlp  (Helping):** 14 nodes | 24 edges | binary
+- **wiring_job  (Job Trading):** 14 nodes | 49 edges | weighted
+
+### Attributes
+
+#### Node Attributes (All Networks)
+
+- **name:** Worker ID
+- **job_type:** Inspector, Solderer, or Wireman
+
+#### Edge Attributes (wiring_job only)
+
+- **weight:** Number of times job assignments were traded
+
+### References
+
+Breiger R., Boorman S. and Arabie P. (1975). An algorithm for clustering relational data with applications to social network analysis and comparison with multidimensional scaling. Journal of Mathematical Psychology, 12, 328-383.
+
+Homans G. (1950). The human group. New York: Harcourt-Brace.
+
+Roethlisberger F. and Dickson W. (1939). Management and the worker. Cambridge: Cambridge University Press.
